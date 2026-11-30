@@ -1,0 +1,39 @@
+{
+  "releaseNote": "Verify these numbers against official sources before release.",
+  "countries": {
+    "india": {
+      "label": "India",
+      "lines": [
+        {
+          "name": "Tele-MANAS",
+          "number": "14416",
+          "detail": "Mental health support"
+        }
+      ]
+    },
+    "us_canada": {
+      "label": "US/Canada",
+      "lines": [
+        {
+          "name": "988 crisis line",
+          "number": "988",
+          "detail": "Call or text 988"
+        }
+      ]
+    },
+    "uk": {
+      "label": "UK",
+      "lines": [
+        {
+          "name": "Samaritans",
+          "number": "116 123",
+          "detail": "Call free, any time"
+        }
+      ]
+    }
+  },
+  "campus": {
+    "name": "Your campus counselling centre",
+    "detail": "Contact your campus counselling centre for support."
+  }
+}
